@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58e972d4adb19e543a81a333c862a20c, type: 3}
+  m_Name: Item Effect - Buff - Damage and Attack Speed
+  m_EditorClassIdentifier: 
+  effectDescription: "\u63D0\u534740\u7684\u4F24\u5BB3\u548C15\u7684\u653B\u51FB\u901F\u5EA6\u6301\u7EED20s"
+  buffsToApply:
+  - type: 7
+    value: 40
+    duration: 20
+  - type: 6
+    value: 15
+    duration: 20
+  source: 70337232-cd34-4f45-ba82-0e77c39e6564

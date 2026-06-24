@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ed797a15bc23e14f86213298b354c17, type: 3}
+  m_Name: Consumable Data - Potion of Vengeance
+  m_EditorClassIdentifier: 
+  itemName: Potion of Vengeance
+  itemSprite: {fileID: -1086105481712370298, guid: 0d3c7c5ba593d4f46804e6eb73696cff, type: 3}
+  itemType: 4
+  maxSize: 5
+  itemEffect: {fileID: 11400000, guid: 32363a9399cc73749b9448d4109a9c24, type: 2}

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63ecc07b9f1447b47a5ab6a48cdb38de, type: 3}
+  m_Name: List of items - Book
+  m_EditorClassIdentifier: 
+  itemList:
+  - {fileID: 11400000, guid: 0c3b67fc9405b404fa5e72d5cff29904, type: 2}
+  - {fileID: 11400000, guid: e34f044ac1884824ba0fac1f2c02404b, type: 2}

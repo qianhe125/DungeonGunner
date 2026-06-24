@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c9804591224b1a8478477f0da7676585
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - onDamageMaterial: {fileID: 2100000, guid: 47d0ca81cef9cd646943b1507e1192b2, type: 2}
+  - hitVFX: {fileID: 6196664236239419519, guid: 2eeb3de11dc93934bba44e73b9e82d81, type: 3}
+  - hitCritVFX: {fileID: 4688679800753761809, guid: dadc24603ed348c429795fd41695e5e2, type: 3}
+  - lightningStrikeVfx: {fileID: 9074132209380448187, guid: e42eca6efd4ce244d92b1d0f45cc262c, type: 3}
+  - enemyAlert: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
